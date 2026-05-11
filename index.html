@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ASU CreateAI CourseBot Builder Wizard</title>
+    <meta
+      name="description"
+      content="A guided, accessible wizard for planning and building an ASU CreateAI course or tutor bot."
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#wizard-main">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="brand" aria-label="Arizona State University CreateAI Builder">
+          <span class="brand-mark" aria-hidden="true">ASU</span>
+          <span class="brand-text">CreateAI CourseBot Builder</span>
+        </div>
+        <p class="version">Wizard v0.1 | Updated May 2026</p>
+      </div>
+    </header>
+
+    <main id="wizard-main" class="app-shell">
+      <section class="hero" aria-labelledby="page-title">
+        <div>
+          <p class="eyebrow">Guided setup for course and tutor bots</p>
+          <h1 id="page-title">Plan the bot, then build it in CreateAI.</h1>
+          <p class="hero-copy">
+            This wizard collects the course details, creates copy-ready bot instructions, and walks
+            builders through the CreateAI setup process from project creation through sharing.
+          </p>
+        </div>
+        <div class="privacy-note" aria-labelledby="privacy-title">
+          <h2 id="privacy-title">Privacy</h2>
+          <p>
+            Your answers are saved only in this browser. Export a project file if you want to move
+            work to another computer.
+          </p>
+        </div>
+      </section>
+
+      <div class="layout">
+        <aside class="sidebar" aria-label="Wizard progress">
+          <div class="progress-summary">
+            <p class="step-count" id="step-count">Step 1 of 11</p>
+            <div class="meter" aria-hidden="true">
+              <span id="progress-bar"></span>
+            </div>
+          </div>
+          <nav aria-label="Wizard steps">
+            <ol id="step-list" class="step-list"></ol>
+          </nav>
+        </aside>
+
+        <section class="wizard-panel" aria-labelledby="current-step-title">
+          <div id="status-message" class="status-message" role="status" aria-live="polite"></div>
+          <form id="wizard-form" novalidate>
+            <div id="step-content"></div>
+
+            <div class="wizard-actions" aria-label="Wizard actions">
+              <button type="button" class="button secondary" id="back-button">Back</button>
+              <button type="button" class="button ghost" id="save-button">Save progress</button>
+              <button type="button" class="button primary" id="next-button">Next</button>
+            </div>
+          </form>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        Based on the ASU CreateAI Builder how-to guide. For official support, contact
+        ai-acceleration@asu.edu or use the #createai-community-hub Slack channel.
+      </p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
